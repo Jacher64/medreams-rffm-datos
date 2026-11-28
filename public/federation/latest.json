@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T09:26:27.968Z",
+  "updatedAt": "2026-11-28T17:48:00.731Z",
   "calendar": {
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
@@ -13,7 +13,7 @@
       "id": "2277258",
       "name": "C.D.E. FOOTBALL DREAMS EXPERIENCE 'A'"
     },
-    "refreshedAt": "2026-11-28T09:26:27.968Z",
+    "refreshedAt": "2026-11-28T17:48:00.731Z",
     "matches": [
       {
         "id": "5570805",
@@ -683,121 +683,121 @@
         "teamId": "10",
         "name": "REAL MADRID C.F. 'B'",
         "position": 1,
-        "played": 9,
-        "points": 27,
-        "wins": 9,
+        "played": 10,
+        "points": 30,
+        "wins": 10,
         "draws": 0,
         "losses": 0,
-        "goalsFor": 36,
+        "goalsFor": 42,
         "goalsAgainst": 8
       },
       {
         "teamId": "300551",
         "name": "CLUB ATLETICO DE MADRID S.A.D. 'B'",
         "position": 2,
-        "played": 9,
+        "played": 10,
         "points": 25,
         "wins": 8,
         "draws": 1,
-        "losses": 0,
+        "losses": 1,
         "goalsFor": 24,
-        "goalsAgainst": 6
+        "goalsAgainst": 9
       },
       {
         "teamId": "308588",
         "name": "C.D. GALAPAGAR 'A'",
         "position": 3,
-        "played": 9,
-        "points": 19,
-        "wins": 6,
+        "played": 10,
+        "points": 22,
+        "wins": 7,
         "draws": 1,
         "losses": 2,
-        "goalsFor": 17,
+        "goalsFor": 20,
         "goalsAgainst": 10
       },
       {
         "teamId": "573",
         "name": "GETAFE C.F. S.A.D. 'C'",
         "position": 4,
-        "played": 9,
-        "points": 18,
-        "wins": 6,
+        "played": 10,
+        "points": 21,
+        "wins": 7,
         "draws": 0,
         "losses": 3,
-        "goalsFor": 21,
+        "goalsFor": 23,
         "goalsAgainst": 10
-      },
-      {
-        "teamId": "2209",
-        "name": "C.F. RAYO MAJADAHONDA SAD 'A'",
-        "position": 5,
-        "played": 9,
-        "points": 15,
-        "wins": 5,
-        "draws": 0,
-        "losses": 4,
-        "goalsFor": 24,
-        "goalsAgainst": 13
       },
       {
         "teamId": "201",
         "name": "A.D. COLMENAR VIEJO 'A'",
-        "position": 6,
-        "played": 9,
-        "points": 14,
-        "wins": 4,
+        "position": 5,
+        "played": 10,
+        "points": 17,
+        "wins": 5,
         "draws": 2,
         "losses": 3,
-        "goalsFor": 11,
+        "goalsFor": 13,
         "goalsAgainst": 13
       },
       {
-        "teamId": "299",
-        "name": "LAS ROZAS C.F. 'A'",
-        "position": 7,
-        "played": 9,
-        "points": 13,
-        "wins": 4,
+        "teamId": "2209",
+        "name": "C.F. RAYO MAJADAHONDA SAD 'A'",
+        "position": 6,
+        "played": 10,
+        "points": 16,
+        "wins": 5,
         "draws": 1,
         "losses": 4,
-        "goalsFor": 21,
-        "goalsAgainst": 12
-      },
-      {
-        "teamId": "530015",
-        "name": "ATLETICO CHOPERA ALCOBENDAS 04 'A'",
-        "position": 8,
-        "played": 9,
-        "points": 12,
-        "wins": 3,
-        "draws": 3,
-        "losses": 3,
-        "goalsFor": 21,
-        "goalsAgainst": 15
+        "goalsFor": 25,
+        "goalsAgainst": 14
       },
       {
         "teamId": "846596",
         "name": "RAYO CIUDAD ALCOBENDAS C.F. 'B'",
-        "position": 9,
-        "played": 9,
-        "points": 12,
-        "wins": 3,
+        "position": 7,
+        "played": 10,
+        "points": 15,
+        "wins": 4,
         "draws": 3,
         "losses": 3,
-        "goalsFor": 10,
-        "goalsAgainst": 10
+        "goalsFor": 13,
+        "goalsAgainst": 12
       },
       {
         "teamId": "127",
         "name": "C.D. SAN FERNANDO 'A'",
-        "position": 10,
-        "played": 9,
-        "points": 11,
-        "wins": 3,
+        "position": 8,
+        "played": 10,
+        "points": 14,
+        "wins": 4,
         "draws": 2,
         "losses": 4,
-        "goalsFor": 11,
-        "goalsAgainst": 13
+        "goalsFor": 14,
+        "goalsAgainst": 14
+      },
+      {
+        "teamId": "299",
+        "name": "LAS ROZAS C.F. 'A'",
+        "position": 9,
+        "played": 10,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 5,
+        "goalsFor": 21,
+        "goalsAgainst": 18
+      },
+      {
+        "teamId": "530015",
+        "name": "ATLETICO CHOPERA ALCOBENDAS 04 'A'",
+        "position": 10,
+        "played": 10,
+        "points": 12,
+        "wins": 3,
+        "draws": 3,
+        "losses": 4,
+        "goalsFor": 21,
+        "goalsAgainst": 17
       },
       {
         "teamId": "9888257",
@@ -815,49 +815,49 @@
         "teamId": "2277258",
         "name": "C.D.E. FOOTBALL DREAMS EXPERIENCE 'A'",
         "position": 12,
-        "played": 9,
-        "points": 8,
+        "played": 10,
+        "points": 9,
         "wins": 2,
-        "draws": 2,
+        "draws": 3,
         "losses": 5,
-        "goalsFor": 8,
-        "goalsAgainst": 15
+        "goalsFor": 9,
+        "goalsAgainst": 16
       },
       {
         "teamId": "795",
         "name": "A.D. VILLA ROSA 'A'",
         "position": 13,
-        "played": 9,
+        "played": 10,
         "points": 7,
         "wins": 2,
         "draws": 1,
-        "losses": 6,
+        "losses": 7,
         "goalsFor": 10,
-        "goalsAgainst": 29
+        "goalsAgainst": 31
       },
       {
         "teamId": "112",
         "name": "ARAVACA C.F. - CEIBA 'A'",
         "position": 14,
-        "played": 9,
+        "played": 10,
         "points": 6,
         "wins": 1,
         "draws": 3,
-        "losses": 5,
-        "goalsFor": 7,
-        "goalsAgainst": 17
+        "losses": 6,
+        "goalsFor": 8,
+        "goalsAgainst": 20
       },
       {
         "teamId": "1880",
         "name": "C.F. POZUELO DE ALARCON 'A'",
         "position": 15,
-        "played": 9,
+        "played": 10,
         "points": 6,
         "wins": 2,
         "draws": 0,
-        "losses": 7,
-        "goalsFor": 6,
-        "goalsAgainst": 29
+        "losses": 8,
+        "goalsFor": 8,
+        "goalsAgainst": 32
       },
       {
         "teamId": "334217",
@@ -872,12 +872,12 @@
         "goalsAgainst": 34
       }
     ],
-    "refreshedAt": "2026-11-28T09:26:27.968Z",
+    "refreshedAt": "2026-11-28T17:48:00.731Z",
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
       "url": "https://www.rffm.es/competicion/clasificaciones?temporada=22&tipojuego=1&competicion=26737811&grupo=26737812"
     },
-    "round": 9,
+    "round": 10,
     "season": "2026-2027",
     "competition": "DIVISIÓN DE HONOR INFANTIL",
     "group": "Grupo 1"
