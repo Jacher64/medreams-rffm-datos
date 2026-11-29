@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:17:27.035Z",
+  "updatedAt": "2026-11-29T21:27:12.365Z",
   "calendar": {
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
@@ -13,7 +13,7 @@
       "id": "2277258",
       "name": "C.D.E. FOOTBALL DREAMS EXPERIENCE 'A'"
     },
-    "refreshedAt": "2026-11-29T13:17:27.035Z",
+    "refreshedAt": "2026-11-29T21:27:12.365Z",
     "matches": [
       {
         "id": "5570805",
@@ -788,9 +788,21 @@
         "goalsAgainst": 18
       },
       {
+        "teamId": "9888257",
+        "name": "SAD COLEGIO MIRAMADRID - PARACUELLOS 'B'",
+        "position": 10,
+        "played": 10,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 5,
+        "goalsFor": 11,
+        "goalsAgainst": 14
+      },
+      {
         "teamId": "530015",
         "name": "ATLETICO CHOPERA ALCOBENDAS 04 'A'",
-        "position": 10,
+        "position": 11,
         "played": 10,
         "points": 12,
         "wins": 3,
@@ -798,18 +810,6 @@
         "losses": 4,
         "goalsFor": 21,
         "goalsAgainst": 17
-      },
-      {
-        "teamId": "9888257",
-        "name": "SAD COLEGIO MIRAMADRID - PARACUELLOS 'B'",
-        "position": 11,
-        "played": 9,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 5,
-        "goalsFor": 10,
-        "goalsAgainst": 14
       },
       {
         "teamId": "2277258",
@@ -863,16 +863,16 @@
         "teamId": "334217",
         "name": "C.D. CHAMARTIN VERGARA - ALCOBENDAS 'A'",
         "position": 16,
-        "played": 9,
+        "played": 10,
         "points": 2,
         "wins": 0,
         "draws": 2,
-        "losses": 7,
+        "losses": 8,
         "goalsFor": 11,
-        "goalsAgainst": 34
+        "goalsAgainst": 35
       }
     ],
-    "refreshedAt": "2026-11-29T13:17:27.035Z",
+    "refreshedAt": "2026-11-29T21:27:12.365Z",
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
       "url": "https://www.rffm.es/competicion/clasificaciones?temporada=22&tipojuego=1&competicion=26737811&grupo=26737812"
