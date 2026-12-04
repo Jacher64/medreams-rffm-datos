@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:29:17.363Z",
+  "updatedAt": "2026-12-04T09:59:23.394Z",
   "calendar": {
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
@@ -13,7 +13,7 @@
       "id": "2277258",
       "name": "C.D.E. FOOTBALL DREAMS EXPERIENCE 'A'"
     },
-    "refreshedAt": "2026-12-03T19:29:17.363Z",
+    "refreshedAt": "2026-12-04T09:59:23.394Z",
     "matches": [
       {
         "id": "5570805",
@@ -683,13 +683,13 @@
         "teamId": "10",
         "name": "REAL MADRID C.F. 'B'",
         "position": 1,
-        "played": 10,
-        "points": 30,
-        "wins": 10,
+        "played": 11,
+        "points": 33,
+        "wins": 11,
         "draws": 0,
         "losses": 0,
-        "goalsFor": 42,
-        "goalsAgainst": 8
+        "goalsFor": 46,
+        "goalsAgainst": 9
       },
       {
         "teamId": "300551",
@@ -707,13 +707,13 @@
         "teamId": "308588",
         "name": "C.D. GALAPAGAR 'A'",
         "position": 3,
-        "played": 10,
+        "played": 11,
         "points": 22,
         "wins": 7,
         "draws": 1,
-        "losses": 2,
-        "goalsFor": 20,
-        "goalsAgainst": 10
+        "losses": 3,
+        "goalsFor": 21,
+        "goalsAgainst": 14
       },
       {
         "teamId": "573",
@@ -872,12 +872,12 @@
         "goalsAgainst": 35
       }
     ],
-    "refreshedAt": "2026-12-03T19:29:17.363Z",
+    "refreshedAt": "2026-12-04T09:59:23.394Z",
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
       "url": "https://www.rffm.es/competicion/clasificaciones?temporada=22&tipojuego=1&competicion=26737811&grupo=26737812"
     },
-    "round": 10,
+    "round": 12,
     "season": "2026-2027",
     "competition": "DIVISIÓN DE HONOR INFANTIL",
     "group": "Grupo 1"
