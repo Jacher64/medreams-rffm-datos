@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T05:16:31.228Z",
+  "updatedAt": "2026-12-10T20:54:53.373Z",
   "calendar": {
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
@@ -13,7 +13,7 @@
       "id": "2277258",
       "name": "C.D.E. FOOTBALL DREAMS EXPERIENCE 'A'"
     },
-    "refreshedAt": "2026-12-10T05:16:31.228Z",
+    "refreshedAt": "2026-12-10T20:54:53.373Z",
     "matches": [
       {
         "id": "5570805",
@@ -261,8 +261,8 @@
         "id": "5570899",
         "round": 12,
         "date": "2026-12-19",
-        "kickoff": null,
-        "venue": "PARACUELLOS - ESTADIO MUNICIPAL (HA)(HA)",
+        "kickoff": "12:00",
+        "venue": "PARACUELLOS - PVO. MUNICIPAL (HA)(HA)",
         "homeTeam": {
           "id": "9888257",
           "name": "SAD COLEGIO MIRAMADRID - PARACUELLOS 'B'"
@@ -872,7 +872,7 @@
         "goalsAgainst": 35
       }
     ],
-    "refreshedAt": "2026-12-10T05:16:31.228Z",
+    "refreshedAt": "2026-12-10T20:54:53.373Z",
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
       "url": "https://www.rffm.es/competicion/clasificaciones?temporada=22&tipojuego=1&competicion=26737811&grupo=26737812"
