@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T22:19:24.627Z",
+  "updatedAt": "2026-12-21T01:32:47.963Z",
   "calendar": {
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
@@ -13,7 +13,7 @@
       "id": "2277258",
       "name": "C.D.E. FOOTBALL DREAMS EXPERIENCE 'A'"
     },
-    "refreshedAt": "2026-12-20T22:19:24.627Z",
+    "refreshedAt": "2026-12-21T01:32:47.963Z",
     "matches": [
       {
         "id": "5570805",
@@ -271,8 +271,8 @@
           "id": "2277258",
           "name": "C.D.E. FOOTBALL DREAMS EXPERIENCE 'A'"
         },
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 4,
+        "awayScore": 1,
         "side": "away",
         "opponent": {
           "id": "9888257",
@@ -872,7 +872,7 @@
         "goalsAgainst": 43
       }
     ],
-    "refreshedAt": "2026-12-20T22:19:24.627Z",
+    "refreshedAt": "2026-12-21T01:32:47.963Z",
     "source": {
       "name": "Real Federación de Fútbol de Madrid",
       "url": "https://www.rffm.es/competicion/clasificaciones?temporada=22&tipojuego=1&competicion=26737811&grupo=26737812"
